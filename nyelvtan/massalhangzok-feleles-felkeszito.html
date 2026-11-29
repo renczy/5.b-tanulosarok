@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mássalhangzók csoportosítása – felkészítő</title>
+<link rel="stylesheet" href="../assets/comic.css">
+<style>
+:root{--line:#e5e7eb;--ink:#172033;--violet:#6d28d9;--green:#15803d;--red:#b42318}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#ede9fe,#f8fafc 330px);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+.wrap{max-width:1050px;margin:auto;padding:26px 16px 64px}.back{display:inline-block;margin-bottom:18px;text-decoration:none;font-weight:900}
+.hero,.card,.quiz{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 10px 28px rgba(15,23,42,.07);margin:20px 0}
+h1{font-size:clamp(2rem,6vw,4rem);line-height:1.05;margin:.4rem 0}.lead{color:#667085}.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs a{text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 11px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.box{border:1px solid var(--line);border-radius:17px;padding:15px}.green{background:#eaf8ef}.blue{background:#eaf4ff}.yellow{background:#fff6cc}.pink{background:#fdebf1}
+.rule{border-left:6px solid var(--violet);background:#faf5ff;padding:14px 16px;border-radius:14px}.tip{border-left:6px solid #d97706;background:#fff7ed;padding:14px 16px;border-radius:14px}
+table{width:100%;border-collapse:collapse;margin:12px 0}th,td{border:1px solid var(--line);padding:8px;text-align:center}th{background:#f8fafc}
+.choice{width:100%;text-align:left;margin:7px 0;padding:11px;border-radius:12px;border:1px solid #d1d5db;background:#fff;font:inherit;font-weight:700}.choice.good{background:#ecfdf3}.choice.bad{background:#fff1f2}.feedback{min-height:24px;font-weight:900;margin-top:8px}.ok{color:var(--green)}.no{color:var(--red)}
+.action{border:0;background:var(--violet);color:#fff;padding:9px 13px;border-radius:11px;font-weight:900}.secondary{background:#475569}.taskgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}input,select{width:100%;padding:9px;border:1px solid #cbd5e1;border-radius:10px;font:inherit}
+.flash{border:1px solid var(--line);border-radius:16px;padding:16px;margin:10px 0}.answer{display:none;margin-top:10px;background:#ecfdf3;border:1px solid #86efac;border-radius:12px;padding:11px}
+.score{position:sticky;top:8px;z-index:5;background:rgba(255,255,255,.95);border:1px solid var(--line);border-radius:14px;padding:9px 12px}.bar{height:10px;background:#e5e7eb;border-radius:999px;overflow:hidden}.bar>div{height:100%;width:0;background:linear-gradient(90deg,#7c3aed,#a78bfa)}
+</style>
+<script>document.documentElement.classList.add('auth-locked')</script>
+<link rel="stylesheet" href="../assets/auth.css"><script defer src="../assets/auth.js"></script>
+</head>
+<body class="comic-page subject-nyelvtan"><main class="wrap">
+<a class="back" href="./">← Vissza a nyelvtanhoz</a>
+<section class="hero"><div style="font-size:2.5rem">🔤</div><h1>A mássalhangzók csoportosítása</h1><p class="lead">Elmélet, gyakorlás és szóbeli kikérdezés a füzetben szereplő anyag alapján.</p></section>
+<div class="score"><b>Gyakorlás:</b> <span id="done">0</span>/12 kész • <b><span id="score">0</span> pont</b><div class="bar"><div id="bar"></div></div></div>
+<nav class="tabs"><a href="#elmelet">📘 Elmélet</a><a href="#gyakorlas">✏️ Gyakorlás</a><a href="#feleles">🎤 Felelés</a></nav>
+
+<section id="elmelet" class="card"><h2>1. Elmélet</h2>
+<div class="rule"><b>A magánhangzók mindegyike zöngés hang.</b> Képzésükkor a két hangszalag egymáshoz simul, és a kiáramló levegő megrezegteti őket.</div>
+<p>A mássalhangzók között vannak <b>zöngés</b> és <b>zöngétlen</b> hangok.</p>
+<div class="grid"><div class="box green"><h3>Zöngés</h3><p>A hangszalagok rezegnek. Példák: <b>b, d, z</b>.</p></div><div class="box blue"><h3>Zöngétlen</h3><p>A hangszalagok nyitott állásban vannak, nem keletkezik zönge. Példák: <b>p, t, k</b>.</p></div></div>
+<h3>Zöngés–zöngétlen párok</h3>
+<table><tr><th>Zöngés</th><td>b</td><td>d</td><td>dz</td><td>dzs</td><td>g</td><td>gy</td><td>v</td><td>z</td><td>zs</td></tr>
+<tr><th>Zöngétlen</th><td>p</td><td>t</td><td>c</td><td>cs</td><td>k</td><td>ty</td><td>f</td><td>sz</td><td>s</td></tr></table>
+<div class="grid"><div class="box yellow"><h3>Zöngés, de nincs zöngétlen párja</h3><p><b>j (= ly), l, m, n, ny, r</b></p></div><div class="box pink"><h3>Zöngétlen, de nincs zöngés párja</h3><p><b>h</b></p></div></div>
+</section>
+
+<section class="card"><h2>2. A képzés helye szerint</h2>
+<div class="grid"><div class="box blue"><h3>Ajakhangok</h3><p>b, p, m, v, f</p></div><div class="box green"><h3>Foghangok</h3><p>d, t, n, v, f, z, zs, l, sz, s, dz, dzs, c, cs, r</p></div><div class="box yellow"><h3>Szájpadláshangok</h3><p>g, k, ny, j (= ly), gy, ty</p></div><div class="box pink"><h3>Gégehang</h3><p>h</p></div></div>
+</section>
+
+<section class="card"><h2>3. A képzés módja szerint</h2>
+<table><tr><th>Csoport</th><th>Példák</th></tr><tr><td><b>Zárhangok</b></td><td>b–p, d–t, g–k</td></tr><tr><td><b>Orrhangok</b></td><td>m, n, ny</td></tr><tr><td><b>Réshangok</b></td><td>v–f, z/zs/l – sz/s, j (= ly), h</td></tr><tr><td><b>Zár-réshangok</b></td><td>dz/dzs – c/cs, gy–ty</td></tr><tr><td><b>Pergőhang</b></td><td>r</td></tr></table>
+</section>
+
+<section id="gyakorlas" class="quiz mcq" data-id="1" data-answer="a"><h2>1. Melyik zöngés?</h2><button class="choice" data-v="a">b</button><button class="choice" data-v="b">p</button><button class="choice" data-v="c">t</button><div class="feedback"></div></section>
+<section class="quiz mcq" data-id="2" data-answer="c"><h2>2. Melyik zöngétlen?</h2><button class="choice" data-v="a">d</button><button class="choice" data-v="b">z</button><button class="choice" data-v="c">k</button><div class="feedback"></div></section>
+<section class="quiz mcq" data-id="3" data-answer="b"><h2>3. Mi a b zöngétlen párja?</h2><button class="choice" data-v="a">t</button><button class="choice" data-v="b">p</button><button class="choice" data-v="c">f</button><div class="feedback"></div></section>
+<section class="quiz mcq" data-id="4" data-answer="a"><h2>4. Mi a zs zöngétlen párja?</h2><button class="choice" data-v="a">s</button><button class="choice" data-v="b">sz</button><button class="choice" data-v="c">cs</button><div class="feedback"></div></section>
+<section class="quiz mcq" data-id="5" data-answer="c"><h2>5. Melyik zöngés hangnak nincs zöngétlen párja?</h2><button class="choice" data-v="a">b</button><button class="choice" data-v="b">d</button><button class="choice" data-v="c">m</button><div class="feedback"></div></section>
+<section class="quiz mcq" data-id="6" data-answer="b"><h2>6. Melyik zöngétlen hangnak nincs zöngés párja?</h2><button class="choice" data-v="a">p</button><button class="choice" data-v="b">h</button><button class="choice" data-v="c">k</button><div class="feedback"></div></section>
+<section class="quiz mcq" data-id="7" data-answer="a"><h2>7. Az m a képzés módja szerint:</h2><button class="choice" data-v="a">orrhang</button><button class="choice" data-v="b">zárhang</button><button class="choice" data-v="c">pergőhang</button><div class="feedback"></div></section>
+<section class="quiz mcq" data-id="8" data-answer="c"><h2>8. Az r a képzés módja szerint:</h2><button class="choice" data-v="a">réshang</button><button class="choice" data-v="b">orrhang</button><button class="choice" data-v="c">pergőhang</button><div class="feedback"></div></section>
+<section class="quiz mcq" data-id="9" data-answer="b"><h2>9. A h a képzés helye szerint:</h2><button class="choice" data-v="a">foghang</button><button class="choice" data-v="b">gégehang</button><button class="choice" data-v="c">ajakhang</button><div class="feedback"></div></section>
+<section class="quiz mcq" data-id="10" data-answer="a"><h2>10. A g–k pár a képzés módja szerint:</h2><button class="choice" data-v="a">zárhang</button><button class="choice" data-v="b">réshang</button><button class="choice" data-v="c">orrhang</button><div class="feedback"></div></section>
+
+<section class="quiz" data-id="11" id="pairTask"><h2>11. Egészítsd ki a párokat!</h2><div class="taskgrid">
+<label>b – <input data-a="p"></label><label>d – <input data-a="t"></label><label>g – <input data-a="k"></label><label>gy – <input data-a="ty"></label><label>v – <input data-a="f"></label><label>z – <input data-a="sz"></label><label>zs – <input data-a="s"></label><label>dzs – <input data-a="cs"></label>
+</div><p><button class="action" id="pairCheck">Ellenőrzés</button></p><div class="feedback"></div></section>
+
+<section class="quiz" data-id="12" id="classTask"><h2>12. Hová tartozik?</h2><div class="taskgrid">
+<label><b>ny</b><select data-a="orrhang"><option value="">Válassz</option><option>zárhang</option><option>orrhang</option><option>réshang</option><option>pergőhang</option></select></label>
+<label><b>r</b><select data-a="pergőhang"><option value="">Válassz</option><option>zárhang</option><option>orrhang</option><option>réshang</option><option>pergőhang</option></select></label>
+<label><b>h</b><select data-a="réshang"><option value="">Válassz</option><option>zárhang</option><option>orrhang</option><option>réshang</option><option>pergőhang</option></select></label>
+<label><b>b</b><select data-a="zárhang"><option value="">Válassz</option><option>zárhang</option><option>orrhang</option><option>réshang</option><option>pergőhang</option></select></label>
+</div><p><button class="action" id="classCheck">Ellenőrzés</button></p><div class="feedback"></div></section>
+
+<section id="feleles" class="card"><h2>🎤 Felelés – kikérdezős rész</h2><p class="lead">Mondd el hangosan a választ, és csak utána nyisd le a mintaválaszt.</p>
+<div class="flash"><h3>1. Mi a különbség a zöngés és a zöngétlen mássalhangzók között?</h3><button class="action secondary reveal">Mintaválasz</button><div class="answer">A zöngés mássalhangzók képzésekor keletkezik zönge, a zöngétleneknél nem. Zöngés például a b, d, z; zöngétlen például a p, t, k.</div></div>
+<div class="flash"><h3>2. Sorolj fel legalább öt zöngés–zöngétlen párt!</h3><button class="action secondary reveal">Mintaválasz</button><div class="answer">b–p, d–t, g–k, gy–ty, v–f, z–sz, zs–s, dz–c, dzs–cs.</div></div>
+<div class="flash"><h3>3. Mely zöngés mássalhangzóknak nincs párjuk?</h3><button class="action secondary reveal">Mintaválasz</button><div class="answer">j (= ly), l, m, n, ny, r.</div></div>
+<div class="flash"><h3>4. Mely zöngétlen mássalhangzónak nincs zöngés párja?</h3><button class="action secondary reveal">Mintaválasz</button><div class="answer">A h hangnak.</div></div>
+<div class="flash"><h3>5. Milyen csoportok vannak a képzés helye szerint?</h3><button class="action secondary reveal">Mintaválasz</button><div class="answer">Ajakhangok, foghangok, szájpadláshangok és gégehangok.</div></div>
+<div class="flash"><h3>6. Milyen csoportok vannak a képzés módja szerint?</h3><button class="action secondary reveal">Mintaválasz</button><div class="answer">Zárhangok, orrhangok, réshangok, zár-réshangok és pergőhang.</div></div>
+<div class="flash"><h3>7. Mondj példát zárhangra, orrhangra és pergőhangra!</h3><button class="action secondary reveal">Mintaválasz</button><div class="answer">Zárhang például b vagy p; orrhang m, n vagy ny; pergőhang az r.</div></div>
+<div class="flash"><h3>8. Hová tartozik a h hang?</h3><button class="action secondary reveal">Mintaválasz</button><div class="answer">Zöngétlen, nincs zöngés párja; a képzés helye szerint gégehang, a képzés módja szerint réshang.</div></div>
+<div class="flash"><h3>9. Hová tartozik a ny hang?</h3><button class="action secondary reveal">Mintaválasz</button><div class="answer">Zöngés, nincs zöngétlen párja; szájpadláshang és orrhang.</div></div>
+<div class="flash"><h3>10. Hová tartozik az r hang?</h3><button class="action secondary reveal">Mintaválasz</button><div class="answer">Zöngés, nincs zöngétlen párja; a képzés módja szerint pergőhang.</div></div>
+</section>
+
+<section class="card"><h2>Gyors ellenőrzőlista</h2><p>☐ Tudom a zöngés–zöngétlen párokat.<br>☐ Tudom, mely hangoknak nincs párjuk.<br>☐ Fel tudom sorolni a képzés helye szerinti csoportokat.<br>☐ Fel tudom sorolni a képzés módja szerinti csoportokat.<br>☐ Egy-egy hangot több szempont szerint is be tudok sorolni.</p></section>
+</main>
+<script>
+const total=12,done=new Set(),correct=new Set(),D=document.getElementById('done'),S=document.getElementById('score'),B=document.getElementById('bar');
+function upd(){D.textContent=done.size;S.textContent=correct.size;B.style.width=(done.size/total*100)+'%'}
+function mark(id,ok,fb,yes='Helyes! ✓',no='Még nem jó. Próbáld újra!'){done.add(String(id));ok?correct.add(String(id)):correct.delete(String(id));fb.textContent=ok?yes:no;fb.className='feedback '+(ok?'ok':'no');upd()}
+document.querySelectorAll('.mcq').forEach(box=>{const a=box.dataset.answer,id=box.dataset.id,fb=box.querySelector('.feedback');box.querySelectorAll('.choice').forEach(btn=>btn.onclick=()=>{box.querySelectorAll('.choice').forEach(b=>b.classList.remove('good','bad'));const ok=btn.dataset.v===a;btn.classList.add(ok?'good':'bad');mark(id,ok,fb)})});
+pairCheck.onclick=()=>{let n=0,ok=true;pairTask.querySelectorAll('input').forEach(i=>{const g=i.value.trim().toLowerCase()===i.dataset.a;i.style.borderColor=g?'#22c55e':'#ef4444';g?n++:ok=false});mark(11,ok,pairTask.querySelector('.feedback'),'Mind a 8 pár helyes! ✓',n+'/8 pár helyes.')};
+classCheck.onclick=()=>{let n=0,ok=true;classTask.querySelectorAll('select').forEach(s=>{const g=s.value===s.dataset.a;s.style.borderColor=g?'#22c55e':'#ef4444';g?n++:ok=false});mark(12,ok,classTask.querySelector('.feedback'),'Minden besorolás helyes! ✓',n+'/4 helyes.')};
+document.querySelectorAll('.reveal').forEach(b=>b.onclick=()=>{const a=b.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block'});upd();
+</script></body></html>
